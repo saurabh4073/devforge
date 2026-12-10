@@ -526,7 +526,7 @@ function App() {
                             <p>Your input stays in your browser. We don't upload, log, or store the content you process.</p>
                         </div>
                     </div>
-                    <footer>Made for developers, with care. <span>DevForge © {new Date().getFullYear()}</span></footer>
+                    <footer>Made for developers, with care. v1.0.1 <span>DevForge © {new Date().getFullYear()}</span></footer>
                 </>}
             </main>
         </div>
